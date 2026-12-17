@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 - 2026-12-17
+
+- SECURITY.md states the release class, C, with a link to Publishing security classes.
+
 ## 1.0.0 - 2026-12-17
 
 - The page overhauled: every public Raposza product with its repository - Raposza Tools, LabNet, Raposza OIDC, raposza-runtime, BaseNet, the Network Operations Feed and Raposza Skills.
